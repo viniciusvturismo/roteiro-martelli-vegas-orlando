@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roteiro Martelli — 20 e 21/12</title>
+<meta name="claude:search" content="Guia do dia para a família Martelli em Orlando, 20 e 21 de dezembro: compras, almoço e jantar hoje, e o plano do dia de Universal Studios + Islands of Adventure amanhã. Tem endereços, telefones e listas de lojas dos outlets. Parece um mini-site de viagem, com abas Hoje/Amanhã.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* design plan: layout = mobile-first single column, sticky day tabs, card stacks
+     color = warm paper + VTurismo teal (brand) + Florida-citrus amber accent
+     type = Fraunces (display) / Figtree (body) */
+  :root{
+    --paper:#F5F2EB;
+    --paper-raised:#FFFFFF;
+    --ink:#1f2933;
+    --ink-soft:#5C6259;
+    --rule:#E2DCCF;
+    --teal:#0E6E63;
+    --teal-soft:#E6F1EC;
+    --amber:#D98C1F;
+    --amber-soft:#FBF1DF;
+    --coral:#C2512E;
+    --coral-soft:#FBEAE4;
+    --display:'Fraunces', Georgia, serif;
+    --body:'Figtree', -apple-system, sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#1B1E1A;
+      --paper-raised:#242821;
+      --ink:#F1EEE4;
+      --ink-soft:#AFB5A7;
+      --rule:#3A3F34;
+      --teal:#4FBF9B;
+      --teal-soft:#25332C;
+      --amber:#E8A94A;
+      --amber-soft:#332A19;
+      --coral:#E2795A;
+      --coral-soft:#332420;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#1B1E1A;
+    --paper-raised:#242821;
+    --ink:#F1EEE4;
+    --ink-soft:#AFB5A7;
+    --rule:#3A3F34;
+    --teal:#4FBF9B;
+    --teal-soft:#25332C;
+    --amber:#E8A94A;
+    --amber-soft:#332A19;
+    --coral:#E2795A;
+    --coral-soft:#332420;
+  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--body); line-height:1.5;
+    -webkit-text-size-adjust:100%;
+  }
+  h1,h2,h3{font-family:var(--display); font-weight:600; text-wrap:balance; margin:0 0 .3em}
+
+  .wrap{max-width:560px; margin:0 auto; padding:0 16px 48px}
+
+  header.top{
+    padding:24px 16px 18px; text-align:left;
+    display:flex; align-items:center; gap:14px;
+  }
+  header.top img{height:40px; width:auto; flex:none}
+  header.top .eyebrow{
+    font-size:.78rem; letter-spacing:.02em; color:var(--teal); font-weight:600; margin:0 0 6px;
+  }
+  header.top h1{font-size:1.4rem; color:var(--ink)}
+  header.top p{margin:.4em 0 0; color:var(--ink-soft); font-size:.95rem}
+
+  nav.tabs{
+    position:sticky; top:0; z-index:10; background:var(--paper);
+    display:flex; gap:8px; padding:10px 16px; margin:0 -16px 20px;
+    border-bottom:1px solid var(--rule);
+  }
+  nav.tabs button{
+    flex:1; font-family:var(--body); font-weight:600; font-size:.95rem;
+    padding:10px 12px; border-radius:10px; border:1px solid var(--rule);
+    background:var(--paper-raised); color:var(--ink-soft); cursor:pointer;
+  }
+  nav.tabs button[aria-selected="true"]{
+    background:var(--teal); border-color:var(--teal); color:#fff;
+  }
+
+  section.day{display:none}
+  section.day.active{display:block}
+
+  .block{margin:0 0 28px}
+  .block > h2{font-size:1.2rem; margin-bottom:4px}
+  .block > .lede{color:var(--ink-soft); font-size:.92rem; margin:0 0 14px}
+
+  .card{
+    background:var(--paper-raised); border:1px solid var(--rule); border-radius:14px;
+    padding:16px; margin:0 0 12px;
+  }
+  .card h3{font-size:1.05rem; margin-bottom:2px; display:flex; align-items:center; gap:8px}
+  .card .tag{
+    font-size:.68rem; font-weight:700; letter-spacing:.03em; text-transform:uppercase;
+    padding:3px 8px; border-radius:99px; background:var(--amber-soft); color:var(--amber);
+    white-space:nowrap;
+  }
+  .card .tag.near{background:var(--teal-soft); color:var(--teal)}
+  .card .tag.far{background:var(--coral-soft); color:var(--coral)}
+  .card .meta{font-size:.88rem; color:var(--ink-soft); margin:6px 0 0}
+  .card .meta a{color:var(--ink-soft); text-decoration:underline; text-decoration-color:var(--rule)}
+  .card .note{font-size:.88rem; margin:8px 0 0; color:var(--ink)}
+  .card .row{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.86rem; color:var(--ink-soft); margin-top:8px}
+  .card .row span{display:inline-flex; align-items:center; gap:5px}
+
+  details.outlet{
+    background:var(--paper-raised); border:1px solid var(--rule); border-radius:14px;
+    padding:14px 16px; margin:0 0 12px;
+  }
+  details.outlet summary{
+    cursor:pointer; font-family:var(--display); font-weight:600; font-size:1.05rem;
+    display:flex; justify-content:space-between; align-items:center; gap:10px;
+    list-style:none;
+  }
+  details.outlet summary::-webkit-details-marker{display:none}
+  details.outlet summary::after{
+    content:'+'; font-family:var(--body); font-size:1.3rem; color:var(--ink-soft); flex:none;
+  }
+  details.outlet[open] summary::after{content:'–'}
+  details.outlet .meta{font-size:.85rem; color:var(--ink-soft); margin:4px 0 12px}
+  .cat{margin:12px 0}
+  .cat h4{
+    font-family:var(--body); font-size:.76rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.03em; color:var(--teal); margin:0 0 6px;
+  }
+  .cat p{margin:0; font-size:.9rem; color:var(--ink)}
+
+  .callout{
+    background:var(--teal-soft); border-radius:14px; padding:16px; margin:0 0 20px;
+    border:1px solid color-mix(in srgb, var(--teal) 25%, transparent);
+  }
+  .callout h3{font-size:1rem; color:var(--teal); margin-bottom:6px}
+  .callout p{margin:0; font-size:.92rem}
+  .callout p + p{margin-top:8px}
+
+  ol.plan{margin:0; padding-left:1.2em; font-size:.95rem}
+  ol.plan li{margin-bottom:10px}
+  ol.plan li b{font-family:var(--display); font-weight:600}
+
+  footer{
+    margin-top:12px; padding-top:16px; border-top:1px solid var(--rule);
+    font-size:.82rem; color:var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <img src="LogoVerde.png" alt="VTurismo">
+    <div>
+      <p class="eyebrow">Família Martelli</p>
+      <h1>Dois dias em Orlando</h1>
+      <p>Sáb 20/12 — dia de compras · Dom 21/12 — Universal &amp; Islands of Adventure</p>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button id="tab-hoje" role="tab" aria-selected="true" aria-controls="dia-hoje">Hoje · 20/12</button>
+    <button id="tab-amanha" role="tab" aria-selected="false" aria-controls="dia-amanha">Amanhã · 21/12</button>
+  </nav>
+
+  <section class="day active" id="dia-hoje">
+
+    <div class="block">
+      <h2>Compras</h2>
+      <p class="lede">Dois endereços pertinho do Cabana Bay — dá pra fazer os dois no mesmo dia sem perder tempo de estrada.</p>
+
+      <details class="outlet" open>
+        <summary>Orlando International Premium Outlets</summary>
+        <p class="meta">4951 International Dr · <a href="https://www.google.com/maps/search/?api=1&query=4951+International+Dr+Orlando+FL+32819">ver no mapa</a> · 1,3 km do hotel · Seg–Sáb 10h–21h, Dom 11h–19h</p>
+        <div class="cat">
+          <h4>Casual &amp; moda jovem</h4>
+          <p>American Eagle, Aerie, Aeropostale, Hollister, Hot Topic, Pacsun, Tillys, Zumiez, Charlotte Russe, Gap Factory, Old Navy, H&amp;M, J.Crew Factory, Banana Republic Factory, Express Factory Outlet</p>
+        </div>
+        <div class="cat">
+          <h4>Esportivo</h4>
+          <p>adidas, Nike Factory Store, Puma, Under Armour, Reebok, New Balance, ASICS, Columbia, Converse, Vans, Skechers, Foot Locker</p>
+        </div>
+        <div class="cat">
+          <h4>Grife</h4>
+          <p>Armani Exchange, Coach Outlet, Michael Kors, Kate Spade, Marc Jacobs, Tory Burch, Karl Lagerfeld, Polo Ralph Lauren, Tommy Hilfiger, Guess, Calvin Klein</p>
+        </div>
+        <div class="cat">
+          <h4>Infantil</h4>
+          <p>Carter's, OshKosh B'Gosh, The Children's Place/Gymboree, Janie and Jack, Polo Ralph Lauren Children</p>
+        </div>
+        <div class="cat">
+          <h4>Disney &amp; pop culture</h4>
+          <p>Disney's Character Warehouse, BoxLunch, Pop Mart, POP US! Collectible &amp; Toys</p>
+        </div>
+        <div class="cat">
+          <h4>Comida</h4>
+          <p>Five Guys, Sbarro, Starbucks, Cinnabon, Sundial Brazilian Cafe, Dave's Hot Chicken, Charleys Philly Steaks</p>
+        </div>
+      </details>
+
+      <details class="outlet">
+        <summary>The Mall at Millenia</summary>
+        <p class="meta">4200 Conroy Rd · <a href="https://www.google.com/maps/search/?api=1&query=4200+Conroy+Rd+Orlando+FL+32839">ver no mapa</a> · 4,4 km do hotel · shopping fechado, com ar — âncoras Bloomingdale's, Macy's e Neiman Marcus</p>
+        <div class="cat">
+          <h4>Grife internacional</h4>
+          <p>Burberry, Chanel, Christian Louboutin, Dior, Ferragamo, Gucci, Hermès, Louis Vuitton, Prada, Saint Laurent, Versace, Cartier, Tiffany &amp; Co.</p>
+        </div>
+        <div class="cat">
+          <h4>Joalheria &amp; relógios</h4>
+          <p>Mayors Jewelers, Rolex Boutique, Breitling, Omega, Tag Heuer, David Yurman, Pandora</p>
+        </div>
+        <div class="cat">
+          <h4>Casual &amp; contemporâneo</h4>
+          <p>Abercrombie &amp; Fitch, Zara, lululemon, Urban Outfitters, Victoria's Secret/PINK, Tommy Bahama, Anthropologie</p>
+        </div>
+        <div class="cat">
+          <h4>Esportivo</h4>
+          <p>Under Armour, JD Sports, Foot Locker, House of Hoops</p>
+        </div>
+        <div class="cat">
+          <h4>Restaurantes</h4>
+          <p>The Cheesecake Factory, California Pizza Kitchen, The Capital Grille, Chick-fil-A, P.F. Chang's, Chipotle</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="block">
+      <h2>Almoço</h2>
+      <p class="lede">Duas opções brasileiras — escolham pela distância.</p>
+
+      <div class="card">
+        <h3>Camila's Restaurant <span class="tag near">perto</span></h3>
+        <p class="meta">Buffet brasileiro, bem informal e gostoso</p>
+        <div class="row">
+          <span>📍 5458 International Dr</span>
+          <span>📞 <a href="tel:+14073542507">(407) 354-2507</a></span>
+          <span>🚗 3 km do hotel</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>BR77 Brazilian Steakhouse <span class="tag far">mais longe</span></h3>
+        <p class="meta">Churrascaria do grupo Camila's</p>
+        <div class="row">
+          <span>📍 3228 Margaritaville Blvd, Kissimmee</span>
+          <span>📞 <a href="tel:+13219004377">(321) 900-4377</a></span>
+          <span>🚗 ~26 km, 25–30 min (região Four Corners/Margaritaville)</span>
+        </div>
+        <p class="note">Só compensa se vocês já estiverem se deslocando pra aquele lado.</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>Jantar</h2>
+      <div class="card">
+        <h3>Yard House <span class="tag near">perto</span></h3>
+        <p class="meta">ICON Park, International Drive — quase embaixo da roda-gigante (The Wheel). Mais de 100 torneiras de chopp diferentes.</p>
+        <div class="row">
+          <span>📍 8367 International Dr</span>
+          <span>📞 <a href="tel:+14073518220">(407) 351-8220</a></span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="day" id="dia-amanha">
+
+    <div class="callout">
+      <h3>⭐ Early Park Admission</h3>
+      <p>Por estarem no Cabana Bay, vocês entram 1h antes do horário oficial de abertura — no Universal Studios ou no Islands. Vale aproveitar pra já pegar as atrações mais concorridas antes da multidão chegar.</p>
+    </div>
+
+    <div class="block">
+      <h2>Plano do dia</h2>
+      <p class="lede">Universal Studios + Islands of Adventure, num pulo só.</p>
+      <ol class="plan">
+        <li><b>Manhã</b> — clássicos do Universal Studios, aproveitando a entrada antecipada</li>
+        <li><b>Tarde</b> — área do Harry Potter (Diagon Alley)</li>
+        <li><b>Fim do dia</b> — Hogwarts Express até o Islands of Adventure (Hogsmeade / Jurassic Park)</li>
+      </ol>
+    </div>
+
+    <div class="block">
+      <h2>Express Pass</h2>
+      <div class="card">
+        <p class="note">Se alguém quiser furar fila (vale bastante a pena nos brinquedos mais radicais), me avisem que eu faço a compra — não precisa ser pra todo mundo, só pra quem for usar mesmo.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    Qualquer dúvida, é só chamar. Boa viagem! — VTurismo
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var tabs = {
+    hoje: {btn: document.getElementById('tab-hoje'), panel: document.getElementById('dia-hoje')},
+    amanha: {btn: document.getElementById('tab-amanha'), panel: document.getElementById('dia-amanha')}
+  };
+  function show(name){
+    Object.keys(tabs).forEach(function(k){
+      var active = k === name;
+      tabs[k].btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      tabs[k].panel.classList.toggle('active', active);
+    });
+    if(location.hash.replace('#','') !== name) history.replaceState(null,'','#'+name);
+  }
+  tabs.hoje.btn.addEventListener('click', function(){ show('hoje'); });
+  tabs.amanha.btn.addEventListener('click', function(){ show('amanha'); });
+  window.addEventListener('hashchange', function(){
+    var h = location.hash.replace('#','');
+    if(tabs[h]) show(h);
+  });
+  var start = location.hash.replace('#','');
+  show(tabs[start] ? start : 'hoje');
+})();
+</script>
+</body>
+</html>
